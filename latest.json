@@ -1,8 +1,8 @@
 {
-  "build": 29949504,
+  "build": 29949533,
   "nativeLevel": 1,
-  "file": "bundle-29949504.zip",
-  "sha256": "4f80f4bd058ca60076f23ad9c384d89eda60e262f5aee7f3fa484e8be7d96e59",
-  "notes": "Update check fixed on iPhone",
-  "sig": "ARpIfXR2dI9OahuH/kBLSuCyZjsakCuItY7Y/MT1LepNfhe2cmaDb7NoMBWUQXwr1YUh9IMydCR2sJjsFbkmCQ=="
+  "file": "bundle-29949533.zip",
+  "sha256": "95ea09240b8bdca24a98bb2f884f9b4a483181922b4185d2a26c21cda100392b",
+  "notes": "Settings shown in Arabic when Arabic is chosen",
+  "sig": "yxBK5InIYevfR8Lw2hKTSa7ux3lz2ewGggPGyxFzsYqXTx/wDCapQQU5PMZeI3rjhWLTcor8qxwuumrVJR8DVA=="
 }
