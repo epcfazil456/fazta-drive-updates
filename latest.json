@@ -1,8 +1,8 @@
 {
-  "build": 29949474,
+  "build": 29949504,
   "nativeLevel": 1,
-  "file": "bundle-29949474.zip",
-  "sha256": "7d04bb362327c37a0afc2c3442fd1d4bb2d18705d661aba6c1d857e57c6fabf3",
-  "notes": "Opening screen with your car's badge and model; faster start",
-  "sig": "QCqXs3PG8mXCwUnQlZxLTZu1YZJsNoT3F38ZexDPk8FsmLqRLdN3AppjCzzZk14+cOiGa2d95sUAXhHZcCu/Ag=="
+  "file": "bundle-29949504.zip",
+  "sha256": "4f80f4bd058ca60076f23ad9c384d89eda60e262f5aee7f3fa484e8be7d96e59",
+  "notes": "Update check fixed on iPhone",
+  "sig": "ARpIfXR2dI9OahuH/kBLSuCyZjsakCuItY7Y/MT1LepNfhe2cmaDb7NoMBWUQXwr1YUh9IMydCR2sJjsFbkmCQ=="
 }
