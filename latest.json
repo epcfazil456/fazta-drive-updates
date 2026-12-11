@@ -1,8 +1,8 @@
 {
-  "build": 29948890,
+  "build": 29949474,
   "nativeLevel": 1,
-  "file": "bundle-29948890.zip",
-  "sha256": "4ec7372b494244278af57f1fa30f2c19d249ea65b38414a397076bc1e8daca5c",
-  "notes": "First in-app update: invoice fixes, full-screen receipts, update check",
-  "sig": "BzzMkQb4M9gS604Dw97vTwSp4yJLD0R6IxS9ccK6A2FLRpAPKx1w92D+wUzIDiNddmponOM8s4vcg6lD0rTbnQ=="
+  "file": "bundle-29949474.zip",
+  "sha256": "7d04bb362327c37a0afc2c3442fd1d4bb2d18705d661aba6c1d857e57c6fabf3",
+  "notes": "Opening screen with your car's badge and model; faster start",
+  "sig": "QCqXs3PG8mXCwUnQlZxLTZu1YZJsNoT3F38ZexDPk8FsmLqRLdN3AppjCzzZk14+cOiGa2d95sUAXhHZcCu/Ag=="
 }
