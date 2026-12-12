@@ -1,8 +1,8 @@
 {
-  "build": 29949533,
+  "build": 29951493,
   "nativeLevel": 1,
-  "file": "bundle-29949533.zip",
-  "sha256": "95ea09240b8bdca24a98bb2f884f9b4a483181922b4185d2a26c21cda100392b",
-  "notes": "Settings shown in Arabic when Arabic is chosen",
-  "sig": "yxBK5InIYevfR8Lw2hKTSa7ux3lz2ewGggPGyxFzsYqXTx/wDCapQQU5PMZeI3rjhWLTcor8qxwuumrVJR8DVA=="
+  "file": "bundle-29951493.zip",
+  "sha256": "38d367c20f1260e86ad415c0192d1265ff512b863a4b8846b5f4ae02d61dcb2e",
+  "notes": "Adapter search shows OBD adapters first",
+  "sig": "4YggSa89F/KyucJDe6RxnJ/IhKHmTBxsNz4weB4aRobJeitiJWTYUaqMMyqjKmL2drpOEctVaeWAG2wF74SlVA=="
 }
