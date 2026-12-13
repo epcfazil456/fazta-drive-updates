@@ -1,8 +1,8 @@
 {
-  "build": 29952785,
+  "build": 29952797,
   "nativeLevel": 1,
-  "file": "bundle-29952785.zip",
-  "sha256": "875afe28bbb8c07fba4d9d4a82c6f45ccf1eae897e4e8757e5dceb85582a8ae9",
-  "notes": "Ready for Challenger 2014, Grand Cherokee 2013, Audi A8 2014; fuel use without a MAF sensor",
-  "sig": "W5zJ1j6rsU0R6e2k1jm018M4jDdqe5HvsJKvAqJGrb7kBNk3ttSPuYu/jZ6VFnKol7vile/yMpR8AQpSQ/Cmcg=="
+  "file": "bundle-29952797.zip",
+  "sha256": "bfc8307b9043751b64ec153eb7c425f279a8a3c68b710c584ee841b045aae5cf",
+  "notes": "VW-only reads checked against the car's make; calm message if a screen fails",
+  "sig": "JbO1KfRs5aLdiWOw43q4I9MP2lMIdHJn6K4KsaN5H76sZuEyvaFY4HeSKgOABfudz+7l5TllEB1QO3egyVmTPQ=="
 }
