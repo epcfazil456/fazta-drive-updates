@@ -1,8 +1,8 @@
 {
-  "build": 29952558,
+  "build": 29952589,
   "nativeLevel": 1,
-  "file": "bundle-29952558.zip",
-  "sha256": "11772216ee10c8f84dfc9417cd81f63c4a1105715df53f556efbcb4c9a064b89",
-  "notes": "Full-car fault scan with history",
-  "sig": "4XekB666EW6Y+jjv6hwowYBsMhqY2XqPezStaYCOLHJMvnlbB8YW3J+6JdVH91cuEPccAx8+OxjWWOvBgKk94g=="
+  "file": "bundle-29952589.zip",
+  "sha256": "a33dbc2ecd34d377df3c93f1d0703d88178f74a61cff276750633d54c049b38b",
+  "notes": "Find readings (testing) in Car survey",
+  "sig": "3fLj0DLYOCqD3W6wlgik8ifDglHD34OtJCJfkxFc/T58j2hPluHRJzBbvhnvS63R/7yXvZ7wA2G+5PAQFVuDhA=="
 }
