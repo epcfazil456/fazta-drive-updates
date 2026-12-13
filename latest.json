@@ -1,8 +1,8 @@
 {
-  "build": 29952719,
+  "build": 29952766,
   "nativeLevel": 1,
-  "file": "bundle-29952719.zip",
-  "sha256": "9f2f9de64d7f1fe192b743e8cc7a5588601e51697cb9f0d1538a67cbc276cc14",
-  "notes": "My readings; your notes for VW codes; self-tests since last clear",
-  "sig": "J6zR7Zxzi++VP7QxJU3hKMnErwEA+GlJSknL81WiF4scKWQ1BmQ/cI0CHyZDB8O2wYW5tcLC9nhgMKTvwUfTQg=="
+  "file": "bundle-29952766.zip",
+  "sha256": "41b0fed1e33b40215eb2408b05e91e9d90d4c75ae6a592021e86152a17932397",
+  "notes": "Acceleration timer; engine light alert while driving",
+  "sig": "LKmSZc17BaMkqw1J5XAbNRMxU3EBBFzwxVDHgcmG8lTz9gIukWevp1M/tRKmnUhguQr05+tUwPDd8/CwXSS6xg=="
 }
