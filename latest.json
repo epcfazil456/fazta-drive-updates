@@ -1,8 +1,8 @@
 {
-  "build": 29952532,
+  "build": 29952547,
   "nativeLevel": 1,
-  "file": "bundle-29952532.zip",
-  "sha256": "35e32b8467d7d9c993b6fad854eb54d76723a4e5432f34ffab507ea200ff0b25",
-  "notes": "Car survey counts only real faults",
-  "sig": "0bW0IO511nYQaOLN5n8BDHQg9Wt9vt4p8kXDZJ3w8y3eYP2Y7CdFMgApLf2vWXTXFu2eznOWY66MA+Pk6nREog=="
+  "file": "bundle-29952547.zip",
+  "sha256": "026e5e22eb09e500ff055743ca71832fc2d093827da2566d2865b7a0517d8f2b",
+  "notes": "Car connects to the car you added",
+  "sig": "AxqW9sFx4YMSdYva7/hGtDfz23JlF/hwi10i66TgdNBEUP+9YpViYqgHChxW1PzDgXrJ5h9MNpUz4rJTJUOHKg=="
 }
