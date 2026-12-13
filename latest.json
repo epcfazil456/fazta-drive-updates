@@ -1,8 +1,8 @@
 {
-  "build": 29952660,
+  "build": 29952705,
   "nativeLevel": 1,
-  "file": "bundle-29952660.zip",
-  "sha256": "6550557ffb8ae896d581921745b131b739d54ae4a9a8d430e4da962a953800f4",
-  "notes": "Mileage check; faulty systems first",
-  "sig": "ont9ktemlmGSgr8H55k4DiA3eG1f4l1xbpWBvEkbOwOXLDb6jHxk2p2QP0WLn0axsI0uOc6AV3KV14+3ZfEUXw=="
+  "file": "bundle-29952705.zip",
+  "sha256": "74b4094adb4f4c42b47ddee91ea189375e93094e67919fc1dcb3149d1e7b1e69",
+  "notes": "Odometer from a dashboard photo",
+  "sig": "V4zjlYT3n5EWvJrwYtHdypGpmjGAT1kFoZ4/xtp4RxNbUalRilkchoiAJtrDD+NwMaESR+N1TVYRvdWyPdyonw=="
 }
