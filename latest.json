@@ -1,8 +1,8 @@
 {
-  "build": 29952705,
+  "build": 29952711,
   "nativeLevel": 1,
-  "file": "bundle-29952705.zip",
-  "sha256": "74b4094adb4f4c42b47ddee91ea189375e93094e67919fc1dcb3149d1e7b1e69",
-  "notes": "Odometer from a dashboard photo",
-  "sig": "V4zjlYT3n5EWvJrwYtHdypGpmjGAT1kFoZ4/xtp4RxNbUalRilkchoiAJtrDD+NwMaESR+N1TVYRvdWyPdyonw=="
+  "file": "bundle-29952711.zip",
+  "sha256": "e65898f6eeb1d04dfdfa8c9c957effe4b98c2a6b93cc5eaf1b98bbf38a090dc8",
+  "notes": "Your car's computers; software change alert; used-car check reads all systems",
+  "sig": "jdET7G88GGrq+W6sWtaG2UgobT7hxQIIc8NyDVmzsAIDCI3SFkc0PfD3kWXThaGP9VBmatELZGhRyqmvjgWHmg=="
 }
