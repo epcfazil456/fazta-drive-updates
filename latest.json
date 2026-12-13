@@ -1,8 +1,8 @@
 {
-  "build": 29952711,
+  "build": 29952719,
   "nativeLevel": 1,
-  "file": "bundle-29952711.zip",
-  "sha256": "e65898f6eeb1d04dfdfa8c9c957effe4b98c2a6b93cc5eaf1b98bbf38a090dc8",
-  "notes": "Your car's computers; software change alert; used-car check reads all systems",
-  "sig": "jdET7G88GGrq+W6sWtaG2UgobT7hxQIIc8NyDVmzsAIDCI3SFkc0PfD3kWXThaGP9VBmatELZGhRyqmvjgWHmg=="
+  "file": "bundle-29952719.zip",
+  "sha256": "9f2f9de64d7f1fe192b743e8cc7a5588601e51697cb9f0d1538a67cbc276cc14",
+  "notes": "My readings; your notes for VW codes; self-tests since last clear",
+  "sig": "J6zR7Zxzi++VP7QxJU3hKMnErwEA+GlJSknL81WiF4scKWQ1BmQ/cI0CHyZDB8O2wYW5tcLC9nhgMKTvwUfTQg=="
 }
