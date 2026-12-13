@@ -1,8 +1,8 @@
 {
-  "build": 29952589,
+  "build": 29952598,
   "nativeLevel": 1,
-  "file": "bundle-29952589.zip",
-  "sha256": "a33dbc2ecd34d377df3c93f1d0703d88178f74a61cff276750633d54c049b38b",
-  "notes": "Find readings (testing) in Car survey",
-  "sig": "3fLj0DLYOCqD3W6wlgik8ifDglHD34OtJCJfkxFc/T58j2hPluHRJzBbvhnvS63R/7yXvZ7wA2G+5PAQFVuDhA=="
+  "file": "bundle-29952598.zip",
+  "sha256": "b069fc355f0ea0146fc482142a454c02b51f1cd3fb0df07d81c2d46b5303da29",
+  "notes": "G-meter, lap timer and refuel estimate in Hub",
+  "sig": "bZ6xPnDsQ39rRbdbMt253QAwGTzMahTE8ijAikPWlm+QEfSrrXd3IICWDwkGTX/Ds7GjwqE8DmRAIBLaqmD4QQ=="
 }
