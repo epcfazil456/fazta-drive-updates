@@ -1,8 +1,8 @@
 {
-  "build": 29952638,
+  "build": 29952651,
   "nativeLevel": 1,
-  "file": "bundle-29952638.zip",
-  "sha256": "31afed51f8c49263a9831c6be6beb4cf5cf0712acc549e00c930f3b613d5fad4",
-  "notes": "Power and torque in Hub",
-  "sig": "ifJsaDs3vTrnK9vMo2LYbK+vXh9biY5dMAFMNSUY0L9yqgxgw4yu/LZAM5mEzK/9EzTsx8OgACziCnPUchlE/g=="
+  "file": "bundle-29952651.zip",
+  "sha256": "11d25b26f7cdba309deb56507af3772a817ff359135095e9114ec33fd19de74b",
+  "notes": "Battery test; Find readings for steering and battery",
+  "sig": "lzrckjh/ZRZRKwqitJFhc9rB9n1TIGc9iMlFr9q/fT0wTFXRQDfiyN71J76odfsKfUTVYSQafxPDzQD+r/6mfA=="
 }
