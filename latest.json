@@ -1,8 +1,8 @@
 {
-  "build": 29952766,
+  "build": 29952776,
   "nativeLevel": 1,
-  "file": "bundle-29952766.zip",
-  "sha256": "41b0fed1e33b40215eb2408b05e91e9d90d4c75ae6a592021e86152a17932397",
-  "notes": "Acceleration timer; engine light alert while driving",
-  "sig": "LKmSZc17BaMkqw1J5XAbNRMxU3EBBFzwxVDHgcmG8lTz9gIukWevp1M/tRKmnUhguQr05+tUwPDd8/CwXSS6xg=="
+  "file": "bundle-29952776.zip",
+  "sha256": "3ef909b6da8eb8d638a9b5b3cabf51e078608208a5408cd330ee40f667ec88f4",
+  "notes": "Home photo: badge removed",
+  "sig": "KqWyAzsLr+K28RQ1nIEW8uR4t2fq7SCBxPuCLbom+R3qjUpnkD6UIhrOgGyM2vQW4NA5uyIZFMEF4oSLRnR1iA=="
 }
