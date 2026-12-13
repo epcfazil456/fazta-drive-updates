@@ -1,8 +1,8 @@
 {
-  "build": 29952598,
+  "build": 29952638,
   "nativeLevel": 1,
-  "file": "bundle-29952598.zip",
-  "sha256": "b069fc355f0ea0146fc482142a454c02b51f1cd3fb0df07d81c2d46b5303da29",
-  "notes": "G-meter, lap timer and refuel estimate in Hub",
-  "sig": "bZ6xPnDsQ39rRbdbMt253QAwGTzMahTE8ijAikPWlm+QEfSrrXd3IICWDwkGTX/Ds7GjwqE8DmRAIBLaqmD4QQ=="
+  "file": "bundle-29952638.zip",
+  "sha256": "31afed51f8c49263a9831c6be6beb4cf5cf0712acc549e00c930f3b613d5fad4",
+  "notes": "Power and torque in Hub",
+  "sig": "ifJsaDs3vTrnK9vMo2LYbK+vXh9biY5dMAFMNSUY0L9yqgxgw4yu/LZAM5mEzK/9EzTsx8OgACziCnPUchlE/g=="
 }
