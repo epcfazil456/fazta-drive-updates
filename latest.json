@@ -1,8 +1,8 @@
 {
-  "build": 29952776,
+  "build": 29952785,
   "nativeLevel": 1,
-  "file": "bundle-29952776.zip",
-  "sha256": "3ef909b6da8eb8d638a9b5b3cabf51e078608208a5408cd330ee40f667ec88f4",
-  "notes": "Home photo: badge removed",
-  "sig": "KqWyAzsLr+K28RQ1nIEW8uR4t2fq7SCBxPuCLbom+R3qjUpnkD6UIhrOgGyM2vQW4NA5uyIZFMEF4oSLRnR1iA=="
+  "file": "bundle-29952785.zip",
+  "sha256": "875afe28bbb8c07fba4d9d4a82c6f45ccf1eae897e4e8757e5dceb85582a8ae9",
+  "notes": "Ready for Challenger 2014, Grand Cherokee 2013, Audi A8 2014; fuel use without a MAF sensor",
+  "sig": "W5zJ1j6rsU0R6e2k1jm018M4jDdqe5HvsJKvAqJGrb7kBNk3ttSPuYu/jZ6VFnKol7vile/yMpR8AQpSQ/Cmcg=="
 }
