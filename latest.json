@@ -1,8 +1,8 @@
 {
-  "build": 29952547,
+  "build": 29952558,
   "nativeLevel": 1,
-  "file": "bundle-29952547.zip",
-  "sha256": "026e5e22eb09e500ff055743ca71832fc2d093827da2566d2865b7a0517d8f2b",
-  "notes": "Car connects to the car you added",
-  "sig": "AxqW9sFx4YMSdYva7/hGtDfz23JlF/hwi10i66TgdNBEUP+9YpViYqgHChxW1PzDgXrJ5h9MNpUz4rJTJUOHKg=="
+  "file": "bundle-29952558.zip",
+  "sha256": "11772216ee10c8f84dfc9417cd81f63c4a1105715df53f556efbcb4c9a064b89",
+  "notes": "Full-car fault scan with history",
+  "sig": "4XekB666EW6Y+jjv6hwowYBsMhqY2XqPezStaYCOLHJMvnlbB8YW3J+6JdVH91cuEPccAx8+OxjWWOvBgKk94g=="
 }
