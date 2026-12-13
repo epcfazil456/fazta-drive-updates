@@ -1,8 +1,8 @@
 {
-  "build": 29952651,
+  "build": 29952654,
   "nativeLevel": 1,
-  "file": "bundle-29952651.zip",
-  "sha256": "11d25b26f7cdba309deb56507af3772a817ff359135095e9114ec33fd19de74b",
-  "notes": "Battery test; Find readings for steering and battery",
-  "sig": "lzrckjh/ZRZRKwqitJFhc9rB9n1TIGc9iMlFr9q/fT0wTFXRQDfiyN71J76odfsKfUTVYSQafxPDzQD+r/6mfA=="
+  "file": "bundle-29952654.zip",
+  "sha256": "8dc1a6543bb148f3d8a5fc7de8469d19011ca70b1206c2e6abbf89732575d532",
+  "notes": "Fix: simulator park guard",
+  "sig": "r/sXTuMATQoa9VyyJdzegQC8BD5C7uIFdQx8YpjnD+Rq6oHxdlkERb07XBb268jVXtVCV+eGKJt1KP/FO1OK3w=="
 }
