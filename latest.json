@@ -1,8 +1,8 @@
 {
-  "build": 29951493,
+  "build": 29952532,
   "nativeLevel": 1,
-  "file": "bundle-29951493.zip",
-  "sha256": "38d367c20f1260e86ad415c0192d1265ff512b863a4b8846b5f4ae02d61dcb2e",
-  "notes": "Adapter search shows OBD adapters first",
-  "sig": "4YggSa89F/KyucJDe6RxnJ/IhKHmTBxsNz4weB4aRobJeitiJWTYUaqMMyqjKmL2drpOEctVaeWAG2wF74SlVA=="
+  "file": "bundle-29952532.zip",
+  "sha256": "35e32b8467d7d9c993b6fad854eb54d76723a4e5432f34ffab507ea200ff0b25",
+  "notes": "Car survey counts only real faults",
+  "sig": "0bW0IO511nYQaOLN5n8BDHQg9Wt9vt4p8kXDZJ3w8y3eYP2Y7CdFMgApLf2vWXTXFu2eznOWY66MA+Pk6nREog=="
 }
